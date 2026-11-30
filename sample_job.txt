@@ -1,0 +1,33 @@
+Junior AI Engineer
+Company: BrightPath Technologies (Bengaluru, India - Hybrid)
+
+About the role
+BrightPath Technologies builds AI-powered tools that help businesses
+automate everyday work. We are looking for a Junior AI Engineer to join
+our small product team and help us build and ship LLM-based features.
+
+Responsibilities
+- Build and maintain applications that use large language model APIs.
+- Develop retrieval-augmented generation (RAG) pipelines over company documents.
+- Write clean, tested Python code and REST APIs using FastAPI or Flask.
+- Evaluate model outputs and improve prompts to increase accuracy.
+- Work with the team to deploy features and fix issues quickly.
+- Document your work and share learnings with the team.
+
+Required skills
+- Strong Python programming skills.
+- Experience with REST APIs and Git.
+- Understanding of machine learning basics.
+- Experience working with LLM APIs (Claude, OpenAI, Gemini or similar).
+- Good communication skills.
+
+Nice to have
+- Experience with vector databases such as Chroma or FAISS.
+- Familiarity with Docker and cloud platforms (AWS, GCP or Azure).
+- Experience with FastAPI.
+- Knowledge of SQL.
+- Open-source contributions or a public GitHub portfolio.
+
+Qualifications
+- Bachelor's degree in Computer Science or a related field.
+- 0 to 2 years of experience. Freshers with strong projects are welcome.

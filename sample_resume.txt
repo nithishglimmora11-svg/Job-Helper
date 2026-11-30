@@ -1,0 +1,42 @@
+ARJUN KUMAR
+Coimbatore, Tamil Nadu | arjun.sample@example.com | github.com/arjun-sample
+
+SUMMARY
+Computer Science graduate with hands-on experience in Python, web development
+and data analysis. Interested in building practical AI applications.
+
+EDUCATION
+B.E. Computer Science and Engineering
+Sample Institute of Technology, Coimbatore | 2021 - 2025 | CGPA: 8.1/10
+
+SKILLS
+Languages: Python, SQL, JavaScript
+Libraries: Pandas, NumPy, scikit-learn, Flask
+Tools: Git, GitHub, VS Code, Jupyter Notebook
+Concepts: REST APIs, data cleaning, basic machine learning
+
+EXPERIENCE
+Python Developer Intern, Sample Tech Solutions | Jan 2025 - Jun 2025
+- Built a Flask API that served sales data to an internal dashboard.
+- Wrote Python scripts to clean and merge customer data from 5 CSV sources,
+  saving the team about 4 hours of manual work every week.
+- Used Git for version control and worked in a team of 4 developers.
+
+PROJECTS
+Student Marks Predictor
+- Trained a scikit-learn regression model on a dataset of 1,000 student
+  records to predict final marks.
+- Achieved an R2 score of 0.82 and deployed it as a simple Flask web app.
+
+PDF Question Answering Chatbot
+- Built a chatbot that answers questions from uploaded PDF files using
+  an LLM API and basic text chunking.
+- Created a simple web interface using Streamlit.
+
+Expense Tracker
+- Developed a command-line app in Python that stores expenses in SQLite
+  and generates monthly summary reports.
+
+CERTIFICATIONS
+- Machine Learning Specialization (Coursera)
+- Python for Everybody (Coursera)
