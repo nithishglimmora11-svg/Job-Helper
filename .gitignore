@@ -1,0 +1,7 @@
+venv/
+ __pycache__/
+resume.txt
+job.txt
+tailored_resume.md
+cover_letter.md
+.env
